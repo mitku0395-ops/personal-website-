@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Mitku Zerefaw, Information Systems student at the University of Gondar.">
+  <title>Mitku Zerefaw | Portfolio</title>
+  <meta name="claude:search" content="Personal portfolio website of an Information Systems student and beginner web developer. Sections cover about me, skills, projects with honest status labels, education and a contact form. Dark navy and purple design with a horizontal menu. Similar to a student resume site.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Mitku Zerefaw</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">My Skills</a></li>
+        <li><a href="#projects">My Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HOME ========== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-hello">Hello, I'm</p>
+          <h1>Mitku Zerefaw</h1>
+          <p class="hero-role">Information Systems student and beginner web developer</p>
+          <p class="hero-desc">
+            I study at the University of Gondar and I am learning to build websites and work with databases.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+            <a href="#contact" class="btn btn-outline">Contact me</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="assets/profile.jpg" alt="Photo of Mitku Zerefaw">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-box reveal">
+          <p>
+            I am an Information Systems student interested in programming, web development,
+            and database technologies. I am learning and practicing different technologies
+            to improve my skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-sub">Technologies I am learning and practicing.</p>
+
+        <ul class="skills-list reveal">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>C++</li>
+          <li>Java</li>
+          <li>SQL</li>
+          <li>MySQL</li>
+          <li>Algorithms (Basics)</li>
+          <li>Problem Solving</li>
+          <li>Object-Oriented Programming (Basics)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-sub">Learning projects, with their honest status.</p>
+
+        <div class="projects-grid">
+
+          <article class="card reveal">
+            <span class="status status-completed">Completed</span>
+            <h3>Personal Portfolio Website</h3>
+            <p>A simple responsive website that introduces me, built with HTML, CSS, and JavaScript.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="status status-progress">In Progress</span>
+            <h3>Student Management System</h3>
+            <p>A practice project to store and manage student records using a database.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="status status-planned">Planned</span>
+            <h3>Library Management System</h3>
+            <p>An idea for a system to manage books and borrowers. I have not started it yet.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="card education-card reveal">
+          <h3>University of Gondar</h3>
+          <p>Information Systems</p>
+          <p class="muted">Currently a student</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-sub">
+            You can send me a message, email me, or reach me on Telegram.
+          </p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:Mitkuzerefaw@gmail.com">Mitkuzerefaw@gmail.com</a></li>
+            <li>Telegram: <a href="https://t.me/mitku18" target="_blank" rel="noopener">@mitku18</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <small class="error" id="name-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <small class="error" id="email-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <small class="error" id="message-error"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Mitku Zerefaw. University of Gondar.</p>
+      <p>
+        <a href="mailto:Mitkuzerefaw@gmail.com">Mitkuzerefaw@gmail.com</a>
+        |
+        <a href="https://t.me/mitku18" target="_blank" rel="noopener">Telegram: @mitku18</a>
+      </p>
+    </div>
+  </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
